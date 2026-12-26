@@ -231,24 +231,23 @@ Artificial Intelligence • Deep Learning • Computer Vision • Medical Image 
 
 ---
 
-## 📊 GitHub Analytics
+
+## 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jeeva484&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeeva484&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jeeva484&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeeva484&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jeeva484&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img width="65%" src="https://streak-stats.demolab.com?user=Jeeva484&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jeeva484&theme=tokyo-night&hide_border=true&area=true&height=250" alt="Contribution Activity"/>
 </p>
 
 ---
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jeeva484&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
-</p>
 
 ---
 
